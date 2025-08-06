@@ -1,0 +1,27 @@
+{
+    "name": "ins-recently-viewed/ins-recently-viewed",
+    "description": "ins-recently-viewed/ins-recently-viewed",
+    "type": "shopware-platform-plugin",
+    "version": "1.0.0",
+    "license": "MIT",
+    "require": {
+        "shopware/core": "~6.6.0"
+    },
+    "extra": {
+        "shopware-plugin-class": "InsRecentlyViewed\\InsRecentlyViewed",
+        "label": {
+            "de-DE": "Skeleton plugin",
+            "en-GB": "InsRecentlyViewed"
+        }
+    },
+    "autoload": {
+        "psr-4": {
+            "InsRecentlyViewed\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "InsRecentlyViewed\\Tests\\": "tests/"
+        }
+    }
+}

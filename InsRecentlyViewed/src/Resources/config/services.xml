@@ -1,0 +1,18 @@
+<?xml version="1.0" ?>
+
+<container xmlns="http://symfony.com/schema/dic/services"
+           xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+           xsi:schemaLocation="http://symfony.com/schema/dic/services http://symfony.com/schema/dic/services/services-1.0.xsd">
+
+    <services>
+        <service id="InsRecentlyViewed\Subscriber\AddProductData" public="true">
+            <argument type="service" id="session.repository"/>
+            <argument type="service" id="sales_channel.product.repository"/>
+            <tag name="kernel.event_subscriber"/>
+        </service>
+
+        <service id="InsRecentlyViewed\Models\SessionHandling\SessionDefinition" public="true">
+            <tag name="shopware.entity.definition" entity="session"/>
+        </service>
+    </services>
+</container>

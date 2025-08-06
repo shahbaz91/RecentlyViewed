@@ -1,0 +1,11 @@
+{% sw_extends '@Storefront/storefront/element/cms-element-product-slider.html.twig' %}
+
+{% block element_product_slider %}
+    {% if element.config.insRecentlyViewed.value %}
+        {% sw_include '@Storefront/storefront/CustomRecentlyView/recentlyViewedProducts.html.twig' %}
+    {% else %}
+        {{ parent() }}
+    {% endif %}
+{% endblock %}
+
+

@@ -1,0 +1,14 @@
+<!-- eslint-disable-next-line sw-deprecation-rules/no-twigjs-blocks -->
+{% block sw_cms_element_product_slider_config_content_products %}
+    <template v-else-if="element.config.products.source === 'default'">
+
+                    <sw-switch-field
+                        v-model:value = "element.config.description.value"
+                        :label="$tc('InsRecentlyViewed.productSlider.productDescription')"
+                    />
+
+
+    </template>
+
+    {% parent %}
+{% endblock %}
